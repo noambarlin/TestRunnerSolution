@@ -17,8 +17,7 @@ All lifecycle and test methods must be **public**, **parameterless**, and **retu
 
 ## Build & Run
 
-Requirements: .NET 7 SDK
-First, you must navigate to the `TestRunnerSolution` directory 
+Requirements: .NET 7 SDK 
 
 1) Build SampleTests (produces a DLL):
 ```bash
