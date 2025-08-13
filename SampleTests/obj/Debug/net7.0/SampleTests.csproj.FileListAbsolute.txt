@@ -1,0 +1,11 @@
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.AssemblyInfoInputs.cache
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.AssemblyInfo.cs
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.csproj.CoreCompileInputs.cache
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\bin\Debug\net7.0\SampleTests.deps.json
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\bin\Debug\net7.0\SampleTests.dll
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\bin\Debug\net7.0\SampleTests.pdb
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.dll
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\refint\SampleTests.dll
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\SampleTests.pdb
+C:\Users\Noam\Desktop\TestRunnerSolution\SampleTests\obj\Debug\net7.0\ref\SampleTests.dll
